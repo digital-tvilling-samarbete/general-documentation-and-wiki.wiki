@@ -11,6 +11,10 @@ When making commits, we should stick to a fixed set of categories to our commit 
 * build: Commits that affect build components like build tools, CICD-pipeline, dependencies, project version, ...
 * chore: Regular code maintenance
 
+Write your commit message in the imperative: "Fix bug" and not "Fixed bug"
+or "Fixes bug." <br> This convention matches up with commit messages generated
+by commands like git merge and git revert.
+
 Example 1 <br>
 `feat: setup express server`
 
